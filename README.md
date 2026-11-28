@@ -168,9 +168,9 @@ Web Development
 
 **Discord:** `imanpunisher0`
 
-**Email:** `YOUR_EMAIL`
+**Email:** `m.imanarabi@gmail.com`
 
-**Website:** `YOUR_WEBSITE`
+**Website:** `imanarabi.ir`
 
 ---
 
